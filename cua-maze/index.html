@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Cua Maze - The hottest crypto meme Pacman game of 2026! 🦀💎">
+    <meta name="theme-color" content="#0a0e27">
+    <title>🦀 Cua Maze - Crypto Meme Pacman 2026 💎</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Header -->
+        <header class="game-header">
+            <div class="logo">
+                <h1>🦀 CUA MAZE 💎</h1>
+                <p class="tagline">The Ultimate Crypto Meme Game 2026</p>
+            </div>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">SCORE</span>
+                    <span class="stat-value" id="score">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">HIGH SCORE</span>
+                    <span class="stat-value" id="highScore">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">LEVEL</span>
+                    <span class="stat-value" id="level">1</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">LIVES</span>
+                    <span class="stat-value" id="lives">🦀🦀🦀</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Game Canvas -->
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas"></canvas>
+            
+            <!-- Game Overlay -->
+            <div class="game-overlay" id="gameOverlay">
+                <div class="overlay-content">
+                    <h2 class="overlay-title">🦀 CUA MAZE 💎</h2>
+                    <p class="overlay-subtitle">Crypto Meme Pacman 2026</p>
+                    <div class="overlay-features">
+                        <div class="feature">🪙 Collect Crypto Tokens</div>
+                        <div class="feature">👻 Dodge Meme Ghosts</div>
+                        <div class="feature">💎 Diamond Hands Power-Up</div>
+                        <div class="feature">🚀 To The Moon!</div>
+                    </div>
+                    <button class="btn-start" id="startBtn">START GAME</button>
+                    <div class="controls-info">
+                        <p><strong>Desktop:</strong> Arrow Keys or WASD</p>
+                        <p><strong>Mobile:</strong> Swipe to Move</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game Over Overlay -->
+            <div class="game-overlay hidden" id="gameOverOverlay">
+                <div class="overlay-content">
+                    <h2 class="overlay-title game-over-title">GAME OVER</h2>
+                    <p class="overlay-subtitle">REKT! 📉</p>
+                    <div class="final-stats">
+                        <div class="final-stat">
+                            <span class="final-label">Final Score</span>
+                            <span class="final-value" id="finalScore">0</span>
+                        </div>
+                        <div class="final-stat">
+                            <span class="final-label">Level Reached</span>
+                            <span class="final-value" id="finalLevel">1</span>
+                        </div>
+                    </div>
+                    <button class="btn-start" id="restartBtn">PLAY AGAIN</button>
+                    <button class="btn-secondary" id="shareBtn">📱 SHARE SCORE</button>
+                </div>
+            </div>
+
+            <!-- Level Complete Overlay -->
+            <div class="game-overlay hidden" id="levelCompleteOverlay">
+                <div class="overlay-content">
+                    <h2 class="overlay-title level-complete-title">LEVEL COMPLETE! 🚀</h2>
+                    <p class="overlay-subtitle">TO THE MOON!</p>
+                    <div class="level-bonus">
+                        <span class="bonus-label">Bonus Points</span>
+                        <span class="bonus-value" id="bonusPoints">+1000</span>
+                    </div>
+                    <button class="btn-start" id="nextLevelBtn">NEXT LEVEL</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Controls -->
+        <div class="mobile-controls" id="mobileControls">
+            <div class="dpad">
+                <button class="dpad-btn dpad-up" data-direction="up">▲</button>
+                <button class="dpad-btn dpad-left" data-direction="left">◄</button>
+                <button class="dpad-btn dpad-right" data-direction="right">►</button>
+                <button class="dpad-btn dpad-down" data-direction="down">▼</button>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="game-footer">
+            <p>Made with 💎 by Solo Founder | <span class="crypto-ticker">BTC: $100K | ETH: $10K | DOGE: $1</span></p>
+            <p class="meme-text">HODL THE CUA! 🦀 DIAMOND HANDS ONLY! 💎🙌</p>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/utils.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/enemies.js"></script>
+    <script src="js/crypto.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
